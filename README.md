@@ -20,9 +20,24 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
 - Severity: High
 - Endpoint: GET /rest/basket/{id}
 - OWASP category: Broken Access Control
-- Steps to reproduce: (write your numbered steps)
-- Impact: (what an attacker gains)
+- Steps to reproduce:
+      -Log in and add an item to the cart
+      -In burp there should be a log with the basket
+      -Send it to the repeater and change the ID from 1 to 2
+      -then you see in the response a basket with 200 which mimics items that are not yours
+- Impact: An attacker can change the script due to the predictable nature and scrape any data. No Malware or any credentials needed.
 - Remediation: Check on the server that the basket belongs to the logged-in user
 
 ![Basket 1 original]()
 ![Basket 2 modified]()
+
+## Finding 3: Exposed Directory With Sensitive Files
+- Severity: High
+- Endpoint: /ftp
+- OWASP category: Security Misconfiguration
+- Steps to Reproduce:
+      -Browse to /ftp
+      -access confidential file and request blocked error message
+- Impact: Attacker gains access Security Framework, Internal file paths, and a stack trace.
+- Make sure errors with info that Attackers can use are not being generated and not having documents listed on the web server that shouldn't be there.
+![
