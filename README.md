@@ -24,5 +24,5 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
 - Impact: (what an attacker gains)
 - Remediation: Check on the server that the basket belongs to the logged-in user
 
-![Basket 1 original](02-bola-basket1-original.png)
-![Basket 2 modified](03-bola-baskest2-repeater.png)
+![Basket 1 original]()
+![Basket 2 modified]()
