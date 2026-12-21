@@ -7,10 +7,11 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
 - Endpoint: POST /rest/user/login
 - OWASP category: Injection
 - Steps to reproduce:
-    Go to the Juice Shop login page and make sure that Burp proxy is on
-    In the email line enter in a SQL injection and anything in the Password section
-    There should be logs in the 
-- Impact: (what an attacker gains)
+    - Go to the Juice Shop login page and make sure that Burp proxy is on
+    - In the email line enter in a SQL injection and anything in the Password section
+    - There should be logs in the 
+- Impact: Since the SQL injection was 1=1. Tt is adding condition where everything is true. With -- making it so the query ignores the password check.
+    *This makes it so that the attacker can bypass and log in as anybody
 - Remediation: Use parameterized queries
 
 ![SQL injection login](01-sqli-login-request-response.png)
@@ -24,4 +25,4 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
 - Remediation: Check on the server that the basket belongs to the logged-in user
 
 ![Basket 1 original](02-bola-basket1-original.png)
-![Basket 2 modified](03-bola-basket2-repeater.png)
+![Basket 2 modified](03-bola-baskest2-repeater.png)
