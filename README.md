@@ -28,8 +28,8 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
 - Impact: An attacker can change the script due to the predictable nature and scrape any data. No Malware or any credentials needed.
 - Remediation: Check on the server that the basket belongs to the logged-in user
 
-![Basket 1 original]()
-![Basket 2 modified]()
+![Basket 1 original](03-Original-Basket.png)
+![Basket 2 modified](03-Changed-Basket.png)
 
 ## Finding 3: Exposed Directory With Sensitive Files
 - Severity: High
@@ -40,4 +40,6 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
       -access confidential file and request blocked error message
 - Impact: Attacker gains access Security Framework, Internal file paths, and a stack trace.
 - Make sure errors with info that Attackers can use are not being generated and not having documents listed on the web server that shouldn't be there.
-![
+![Web server Files /ftp](02-ftp-file-findings)
+![Web Server Error Block]()
+
