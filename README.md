@@ -40,6 +40,6 @@ Lab assessment of OWASP Juice Shop, an intentionally vulnerable app, run locally
       -access confidential file and request blocked error message
 - Impact: Attacker gains access Security Framework, Internal file paths, and a stack trace.
 - Make sure errors with info that Attackers can use are not being generated and not having documents listed on the web server that shouldn't be there.
-![Web server Files /ftp](02-ftp-file-findings)
-![Web Server Error Block]()
+![Web server Files /ftp](02-ftp-file-findings.png)
+![Web Server Error Block](02-ftp-file-error.png)
 
